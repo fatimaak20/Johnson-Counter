@@ -1,0 +1,24 @@
+Riviera-PRO 2025.04.139.9738(Linux64) 2026-06-28 14:21:19
+
+Elaboration top modules:
+Verilog Module                johnson_counter_tb
+
+
+---------------------------------------------------------------------------------------
+Verilog Module          | Library | Info | Compiler Version      | Compilation Options
+---------------------------------------------------------------------------------------
+johnson_counter_tb      | work    |      | 2025.04.139 (Linux64) | -timescale 1ns/1ns
+johnson_counter         | work    |      | 2025.04.139 (Linux64) | -timescale 1ns/1ns
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Library                 | Comment
+---------------------------------------------------------------------------------------
+work                    | None
+---------------------------------------------------------------------------------------
+
+
+Simulation Options: asim +access+r
+
+
+The performance of simulation is reduced. Version EDU Edition
